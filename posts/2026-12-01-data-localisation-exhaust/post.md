@@ -16,6 +16,6 @@ Your data doesn't live where you store it. It lives everywhere you copy it.
 
 When did your team last list every system that gets a copy of a transaction?
 
-The full breakdown (and a 30-day checklist before 1 January) is in the first comment 👇
+The full breakdown (and a 30-day checklist before 1 January): https://orbitintelligence1.substack.com
 
 #CBN #DataLocalisation #Fintech #GRC #DataGovernance

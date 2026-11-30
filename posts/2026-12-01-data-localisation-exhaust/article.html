@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Your Database Moved. Your Data Didn't.</title></head><body>
+<h1>Your Database Moved. Your Data Didn't.</h1>
+<h2>The CBN's data localisation FAQ deserves credit for its candour. Its most important line is the one most teams will skim: the scope covers every copy of a transaction, not just the core.</h2>
+<p><i>Publishing note: use the meme image as the header image: <a href="https://raw.githubusercontent.com/Kevin151herbert/linkedin-post-images/main/posts/2026-12-01-data-localisation-exhaust/meme.png">meme.png</a></i></p>
+<hr>
+<p>With a month to go before the Central Bank of Nigeria's data localisation deadline, most of the conversation has settled into a familiar shape. The deadline is firm. Migration is expensive. Long contracts with global cloud providers are painful to unwind. The banks are mostly ready; the fintechs and newer digital banks are the ones racing. And there is a lively debate about whether local data centres can take the load.</p>
+<p>All of that is true, and all of it frames localisation as one big infrastructure move: lift the core platform out of an offshore cloud region and land it in Nigeria. Get the cutover right and you're done.</p>
+<p>The CBN's own FAQ, updated on 4 November 2026, quietly says otherwise. And before getting to why, it's worth giving the document the credit it has earned.</p>
+<h2>Credit where it's due: a regulator that shows its working</h2>
+<p>Most regulatory FAQs restate the rule in shorter sentences. This one does something rarer. Asked what the biggest barriers to full localisation are, the CBN answers plainly. It acknowledges that newer digital banks and fintechs built their core software directly on offshore public clouds, and that migrating complex systems without disrupting payments is genuinely hard. It warns that dropping even 1% of transactions during a live database move would be a systemic risk, and says migrations should run off-peak with substantial safeguards.</p>
+<p>It goes further. It records that about 75% of Nigeria's data centres are estimated to be in Lagos, that a primary database in Lagos should not rely on a backup in the same city, and that the national grid is fragile enough that data centres effectively run as their own power plants. It cites an industry dialogue it held with NITDA on 28 October 2026 as part of its evidence on capacity.</p>
+<p>That is a regulator writing down the implementation gap instead of pretending it isn't there. I've long believed that practitioners should anticipate the regulator rather than wait for the rule, and bring real insight from the ground whenever they get a conversation. Regulators make better rules when they can see what customers and operators actually face. This FAQ reads like a document shaped by exactly that kind of exchange, and it deserves to be recognised.</p>
+<p>The firmness is just as clear. Asked whether phased, risk-based compliance will be allowed, the answer is "NO": 1 January 2027 remains in force.</p>
+<h2>The missed angle: the scope is every copy</h2>
+<p>Most people think data localisation is a database migration. The missed point is in the FAQ's answer to question 3, on which datasets are in scope. It lists production databases and settlement records, as you'd expect. Then it keeps going: transaction logs, audit trails, reporting databases, backup repositories, replicated datasets, disaster recovery environments, archives, data warehouses, operational telemetry, monitoring information, diagnostic data, fraud monitoring information, security logs, and "any other datasets capable of storing, reconstructing, supporting, or reproducing regulated payment transactions".</p>
+<p>Now think about how a modern fintech actually handles one payment. The core ledger records it. But copies spread almost immediately. An application log captures the request. An error tracker captures a stack trace that includes the payload. The fraud engine scores it and stores the features. The analytics pipeline lands it in a warehouse. A customer support tool attaches it to a ticket when the customer complains. A security platform ingests the logs. A backup job copies the database every night.</p>
+<p>In a cloud-native company, many of those tools are offshore software-as-a-service products, bought by different teams, on different contracts, often on a credit card. None of them is called "the payment system". All of them can hold data capable of reconstructing a payment.</p>
+<p>Picture a Lagos fintech on 2 January 2027. The core platform has moved to a local provider, the migration went smoothly, and the board has been told the project is complete. Then a supervisor asks for the data-flow map. It shows the core in Lagos and the logs, traces, fraud features and support tickets still flowing to servers abroad, as they did all along. The firm didn't defy the rule. It simply defined the project too narrowly.</p>
+<h2>Why smart teams will still miss it</h2>
+<p><b>The project is named after the wrong thing.</b> Call it "the migration" and it belongs to infrastructure, measured by one milestone: cutover. The data exhaust belongs to engineering, fraud, support, data and security teams who were never in the steering committee.</p>
+<p><b>Logs feel like plumbing.</b> Nobody thinks of a debug trace as customer payment data until they search one and find an account number in it. The FAQ removes the distinction: if it can reconstruct a payment, it's in scope.</p>
+<p><b>The evidence bar is continuous.</b> The FAQ asks institutions to demonstrate compliance "on a continuous basis and not solely for periodic examinations", with evidence such as data-flow maps, asset inventories and cloud deployment records. A one-off migration sign-off is not that evidence. A living map is.</p>
+<p><b>Remote support is a copy too.</b> The FAQ allows remote troubleshooting, vendor maintenance and monitoring, but only with governance, access restrictions and audit trails, and only where it doesn't lead to offshore storage, replication or transmission of payment data. A vendor engineer pulling a database extract to debug an issue is exactly the kind of thing it is talking about.</p>
+<h2>What this means for you</h2>
+<p>🟢 <b>Map the copies, not the systems.</b> Start from one transaction and follow every place it lands for a week. That map, not the architecture diagram, is your real scope.</p>
+<p>🟢 <b>Build evidence you could show on any day.</b> A data-flow map that someone owns and updates, a vendor inventory tagged by data location, and access logs for remote support.</p>
+<p>🔴 <b>Declaring victory at cutover.</b> If the board was told "we're localised" because the core moved, correct the message now, before a supervisor does it for you.</p>
+<p>🔴 <b>Vendor access without a trail.</b> If an offshore engineer can reach production data and nobody can show who did what, when, that's a finding waiting to happen.</p>
+<p>❌ <b>Stop saying "it's just logs".</b> Under this FAQ, logs that can reconstruct a payment are payment data.</p>
+<p>A 30-day checklist before 1 January:</p>
+<ul>
+<li><p><b>Week 1, trace:</b> pick three common transaction types and trace every system, tool and vendor that receives any part of them, including logging, error tracking, fraud, analytics, support and backups.</p></li>
+<li><p><b>Week 2, classify:</b> for each destination, record where the data physically sits, who owns the contract and whether it can reconstruct a payment.</p></li>
+<li><p><b>Week 3, close or contain:</b> move, mask or stop each offshore flow you can; for the rest, document a plan and the residual risk, and decide who signs it off.</p></li>
+<li><p><b>Week 4, evidence:</b> assemble the data-flow map, vendor inventory and remote-access controls into a pack you could hand a supervisor tomorrow, and give it a named owner.</p></li>
+</ul>
+<blockquote><p><i>If a supervisor asked us today for every place a single customer payment is stored, could we answer without guessing?</i></p></blockquote>
+<p>Frameworks tell you what to check. They don't tell you how to think. The CBN has written down what's in scope with unusual clarity; the organisations that read the list all the way to the end will be the ones that are actually compliant on 1 January.</p>
+<p><b>Your data doesn't live where you store it. It lives everywhere you copy it.</b></p>
+<h2>Sources</h2>
+<ul>
+<li><p><a href="https://www.cbn.gov.ng/Out/2026/CCD/FAQ%20Data%20Localisation%20Updated%2004-11-2026.pdf">Central Bank of Nigeria, Frequently Asked Questions and Answers on the Data Localisation Circular issued on June 15, 2026 (updated 4 November 2026)</a></p></li>
+<li><p><a href="https://www.thisdaylive.com/2026/10/08/cbn-insists-on-data-localisation-says-no-extension-in-january-2027-deadline/">ThisDay, CBN Insists on Data Localisation, Says No Extension in January 2027 Deadline (8 October 2026)</a></p></li>
+<li><p><a href="https://nairametrics.com/2026/11/06/cbns-january-2027-data-localisation-deadline-puts-banks-fintechs-under-pressure/">Nairametrics, CBN's January 2027 data localisation deadline puts banks, fintechs under pressure (6 November 2026)</a></p></li>
+</ul>
+<hr>
+<p><i>If this resonated, subscribe for new pieces on governance, risk and technology twice a week, written for leaders who care about what a rule makes people do, not just what it makes them file.</i></p>
+</body></html>

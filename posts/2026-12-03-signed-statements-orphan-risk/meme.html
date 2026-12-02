@@ -1,0 +1,52 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Inter:wght@400;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0f1b2d;--gold:#c9a45c;--cream:#f5efe3;--muted:#8a96a8;--red:#ff7a6b;--green:#6fcf97}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1200px;height:1200px;background:var(--navy);font-family:Inter,sans-serif;color:var(--cream);overflow:hidden;position:relative}
+  .frame{position:absolute;inset:36px;border:1.5px solid rgba(201,164,92,.45);border-radius:6px}
+  header{text-align:center;padding-top:72px}
+  .kicker{letter-spacing:.35em;font-size:17px;color:var(--gold);font-weight:600}
+  h1{font-family:'Playfair Display',serif;font-weight:800;font-size:62px;margin-top:14px;line-height:1.05}
+  h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+  .sub{margin-top:12px;font-size:22px;color:var(--muted)}
+  .grid{position:relative;margin:38px auto 0;width:920px;height:640px}
+  .card{position:absolute;width:420px;height:210px;background:var(--cream);color:var(--navy);border-radius:8px;padding:20px 24px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+  .card .role{font-weight:800;font-size:16px;letter-spacing:.2em;color:#6b7280}
+  .card .duty{font-family:'Playfair Display',serif;font-weight:600;font-size:29px;line-height:1.2;margin-top:8px}
+  .card .sig{font-family:Caveat,cursive;font-size:36px;color:#23407a;margin-top:10px}
+  .card .fine{font-size:17px;color:#6b7280;font-style:italic;position:absolute;bottom:14px;left:24px;right:24px}
+  .stamp{position:absolute;top:18px;right:18px;border:3px solid #4f8a6b;color:#4f8a6b;font-weight:800;font-size:15px;letter-spacing:.12em;padding:4px 8px;border-radius:4px;transform:rotate(8deg)}
+  .c1{left:0;top:0}.c2{right:0;top:0}.c3{left:0;bottom:0}.c4{right:0;bottom:0}
+  .gap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:400px;text-align:center;display:flex;align-items:center;justify-content:center;gap:14px}
+  .gap .lbl{display:inline-block;background:var(--navy);border:2px dashed var(--red);color:var(--red);font-weight:800;font-size:20px;letter-spacing:.08em;padding:12px 16px;text-align:left;border-radius:6px;line-height:1.35}
+  footer{position:absolute;bottom:74px;left:0;right:0;text-align:center}
+  .quote{font-family:'Playfair Display',serif;font-size:33px;line-height:1.35;padding:0 140px}
+  .quote b{color:var(--gold);font-weight:600}
+  .tag{margin-top:14px;font-size:15px;letter-spacing:.3em;color:var(--muted)}
+</style></head>
+<body>
+<div class="frame"></div>
+<header>
+  <div class="kicker">CRD VI · INDIVIDUAL STATEMENTS</div>
+  <h1>Everyone <em>signed</em> their piece.</h1>
+  <div class="sub">The incident happened in the piece nobody signed.</div>
+</header>
+
+<div class="grid">
+  <div class="card c1"><div class="stamp">SIGNED</div><div class="role">COO</div><div class="duty">Outsourcing contracts</div><div class="sig">J. Operations</div><div class="fine">*Excludes the data inside them.</div></div>
+  <div class="card c2"><div class="stamp">SIGNED</div><div class="role">CISO</div><div class="duty">Our own systems</div><div class="sig">K. Security</div><div class="fine">*"Our" reviewed by legal. Twice.</div></div>
+  <div class="card c3"><div class="stamp">SIGNED</div><div class="role">CHIEF DATA OFFICER</div><div class="duty">Data policy</div><div class="sig">A. Data</div><div class="fine">*Policy. Not the actual data.</div></div>
+  <div class="card c4"><div class="stamp">SIGNED</div><div class="role">HEAD OF PRODUCT</div><div class="duty">Growth</div><div class="sig">M. Product</div><div class="fine">*Fraud on new products: see "shared".</div></div>
+  <div class="gap">
+    <svg width="80" height="72" viewBox="0 0 90 80"><path d="M45 6 C58 24 72 30 66 52 C62 68 50 76 45 76 C34 76 20 68 22 50 C24 38 34 34 36 22 C42 30 40 40 48 42 C52 32 48 18 45 6 Z" fill="#e0a93b"/><path d="M45 40 C52 50 56 56 52 66 C49 72 41 72 38 66 C35 58 42 52 45 40 Z" fill="#ff7a6b"/></svg>
+    <div class="lbl">CUSTOMER DATA<br>AT THE VENDOR<br><span style="font-weight:600;font-size:17px">OWNER: "SHARED"</span></div>
+  </div>
+</div>
+
+<footer>
+  <div class="quote">A signature creates accountability for what's written.<br><b>And an alibi for everything that isn't.</b></div>
+  <div class="tag">GOVERNANCE IS THE FIX</div>
+</footer>
+</body></html>

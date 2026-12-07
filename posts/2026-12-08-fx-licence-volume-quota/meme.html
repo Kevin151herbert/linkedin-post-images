@@ -1,0 +1,96 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Inter:wght@400;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0f1b2d;--gold:#c9a45c;--cream:#f5efe3;--muted:#8a96a8;--red:#ff7a6b;--green:#6fcf97}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1200px;height:1200px;background:var(--navy);font-family:Inter,sans-serif;color:var(--cream);overflow:hidden;position:relative}
+  .frame{position:absolute;inset:36px;border:1.5px solid rgba(201,164,92,.45);border-radius:6px}
+  header{text-align:center;padding-top:72px}
+  .kicker{letter-spacing:.35em;font-size:17px;color:var(--gold);font-weight:600}
+  h1{font-family:'Playfair Display',serif;font-weight:800;font-size:60px;margin-top:14px;line-height:1.05}
+  h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+  .sub{margin-top:12px;font-size:22px;color:var(--muted)}
+  .stage{position:absolute;top:290px;left:80px;right:80px;height:620px}
+  .scene{position:absolute;left:0;top:0;width:470px;height:620px}
+  .card{position:absolute;right:0;top:10px;width:540px;background:var(--cream);color:var(--navy);border-radius:8px;padding:26px 30px 22px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+  .card .ttl{font-family:'Playfair Display',serif;font-weight:800;font-size:30px;line-height:1.15}
+  .card .ttl2{font-size:15px;letter-spacing:.2em;color:#6b7280;font-weight:700;margin-top:6px}
+  .card ul{list-style:none;margin-top:16px}
+  .card li{display:flex;justify-content:space-between;gap:14px;border-top:1px dashed #c9bfa8;padding:11px 0;font-size:19px;line-height:1.3}
+  .card li b{font-weight:700;flex:0 0 205px}
+  .card li span{text-align:right;color:#3b4658}
+  .card li .no{color:#b3412f;font-weight:700}
+  .note{font-family:Caveat,cursive;font-size:30px;color:#23407a;margin-top:10px;line-height:1.1}
+  footer{position:absolute;bottom:74px;left:0;right:0;text-align:center}
+  .quote{font-family:'Playfair Display',serif;font-size:36px;line-height:1.35;padding:0 140px}
+  .quote b{color:var(--gold);font-weight:600}
+  .tag{margin-top:14px;font-size:15px;letter-spacing:.3em;color:var(--muted)}
+</style></head>
+<body>
+<div class="frame"></div>
+<header>
+  <div class="kicker">CBN · FX DEALER CATEGORIES · 2 DEC 2026</div>
+  <h1>Dollars may <em>not</em> stay the night.</h1>
+  <div class="sub">Welcome to your ₦20bn licence. Please check out by close of business.</div>
+</header>
+
+<div class="stage">
+  <svg class="scene" viewBox="0 0 470 620">
+    <!-- hotel facade -->
+    <rect x="20" y="40" width="300" height="470" rx="6" fill="#16263d" stroke="#c9a45c" stroke-width="2"/>
+    <rect x="50" y="10" width="240" height="56" rx="6" fill="#c9a45c"/>
+    <text x="170" y="46" text-anchor="middle" font-family="Playfair Display" font-weight="800" font-size="26" fill="#0f1b2d">HOTEL NFEM</text>
+    <!-- windows -->
+    <g fill="#24395a">
+      <rect x="55" y="95" width="60" height="50" rx="4"/><rect x="140" y="95" width="60" height="50" rx="4"/><rect x="225" y="95" width="60" height="50" rx="4"/>
+      <rect x="55" y="170" width="60" height="50" rx="4"/><rect x="140" y="170" width="60" height="50" rx="4"/><rect x="225" y="170" width="60" height="50" rx="4"/>
+    </g>
+    <!-- sign -->
+    <rect x="55" y="248" width="230" height="74" rx="4" fill="#f5efe3"/>
+    <text x="170" y="276" text-anchor="middle" font-family="Inter" font-weight="800" font-size="16" fill="#b3412f">CHECK-OUT: TODAY</text>
+    <text x="170" y="302" text-anchor="middle" font-family="Inter" font-weight="600" font-size="15" fill="#0f1b2d">Overnight stays: prohibited</text>
+    <!-- door -->
+    <rect x="120" y="360" width="100" height="150" rx="4" fill="#0f1b2d" stroke="#c9a45c" stroke-width="2"/>
+    <!-- moon -->
+    <path d="M410 70 a38 38 0 1 0 30 62 a30 30 0 1 1 -30 -62z" fill="#c9a45c" opacity=".85"/>
+    <!-- stick figure (CFO) pushing suitcase -->
+    <g stroke="#f5efe3" stroke-width="5" stroke-linecap="round" fill="none">
+      <circle cx="262" cy="420" r="20"/>
+      <line x1="262" y1="440" x2="262" y2="500"/>
+      <line x1="262" y1="460" x2="310" y2="470"/>
+      <line x1="262" y1="500" x2="245" y2="545"/>
+      <line x1="262" y1="500" x2="282" y2="545"/>
+      <path d="M254 422 q8 7 16 0"/>
+    </g>
+    <!-- suitcase with $ -->
+    <rect x="312" y="440" width="96" height="74" rx="8" fill="#6fcf97"/>
+    <rect x="345" y="428" width="30" height="14" rx="4" fill="none" stroke="#6fcf97" stroke-width="5"/>
+    <text x="360" y="492" text-anchor="middle" font-family="Playfair Display" font-weight="800" font-size="44" fill="#0f1b2d">$</text>
+    <!-- motion lines -->
+    <g stroke="#c9a45c" stroke-width="3" stroke-linecap="round"><line x1="420" y1="455" x2="450" y2="455"/><line x1="420" y1="477" x2="458" y2="477"/><line x1="420" y1="499" x2="446" y2="499"/></g>
+    <!-- ground -->
+    <line x1="0" y1="548" x2="470" y2="548" stroke="#c9a45c" stroke-width="2" opacity=".5"/>
+    <text x="235" y="592" text-anchor="middle" font-family="Caveat" font-size="30" fill="#c9a45c">"Lovely stay. Earned us the spread."</text>
+  </svg>
+
+  <div class="card">
+    <div class="ttl">House rules</div>
+    <div class="ttl2">CATEGORY 2 WING · NON-BANK DEALERS</div>
+    <ul>
+      <li><b>Deposit</b><span>₦20bn share capital</span></li>
+      <li><b>Overnight guests</b><span class="no">None. Ever.</span></li>
+      <li><b>Room service</b><span>The spread. That's it.</span></li>
+      <li><b>Per resident</b><span>$100k a quarter, across every hotel in town</span></li>
+      <li><b>New guests</b><span>Bank account 6+ months old</span></li>
+      <li><b>Concierge &amp; brokers</b><span class="no">Banned</span></li>
+    </ul>
+    <div class="note">Profit plan: very, very busy days.</div>
+  </div>
+</div>
+
+<footer>
+  <div class="quote">Capital buys the licence.<br><b>Controls decide whether it pays.</b></div>
+  <div class="tag">GOVERNANCE IS THE FIX</div>
+</footer>
+</body></html>

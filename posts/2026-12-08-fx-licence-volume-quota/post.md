@@ -16,6 +16,6 @@ Capital buys the licence. Controls decide whether it pays.
 
 If your founders asked tomorrow whether an FX licence would pay, what would you check first?
 
-The full breakdown (and 4 numbers to model before 28 February) is in the first comment 👇
+The full breakdown (and 4 numbers to model before 28 February): https://orbitintelligence1.substack.com
 
 #CBN #Fintech #ForeignExchange #RiskManagement #GRC

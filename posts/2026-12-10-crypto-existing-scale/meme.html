@@ -1,0 +1,99 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Inter:wght@400;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0f1b2d;--gold:#c9a45c;--cream:#f5efe3;--muted:#8a96a8;--red:#ff7a6b;--green:#6fcf97}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1200px;height:1200px;background:var(--navy);font-family:Inter,sans-serif;color:var(--cream);overflow:hidden;position:relative}
+  .frame{position:absolute;inset:36px;border:1.5px solid rgba(201,164,92,.45);border-radius:6px}
+  header{text-align:center;padding-top:72px}
+  .kicker{letter-spacing:.35em;font-size:17px;color:var(--gold);font-weight:600}
+  h1{font-family:'Playfair Display',serif;font-weight:800;font-size:62px;margin-top:14px;line-height:1.05}
+  h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+  .sub{margin-top:12px;font-size:22px;color:var(--muted)}
+  .stage{position:absolute;top:280px;left:80px;right:80px;height:620px}
+  .scene{position:absolute;left:0;top:0;width:500px;height:620px}
+  .card{position:absolute;right:0;top:10px;width:510px;background:var(--cream);color:var(--navy);border-radius:8px;padding:26px 30px 22px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+  .card .ttl{font-family:'Playfair Display',serif;font-weight:800;font-size:30px;line-height:1.15}
+  .card .ttl2{font-size:15px;letter-spacing:.2em;color:#6b7280;font-weight:700;margin-top:6px}
+  .card ul{list-style:none;margin-top:16px}
+  .card li{display:flex;justify-content:space-between;gap:14px;border-top:1px dashed #c9bfa8;padding:11px 0;font-size:19px;line-height:1.3}
+  .card li b{font-weight:700;flex:0 0 190px}
+  .card li span{text-align:right;color:#3b4658}
+  .card li .no{color:#b3412f;font-weight:700}
+  .card li .ok{color:#2f7d4f;font-weight:700}
+  .note{font-family:Caveat,cursive;font-size:29px;color:#23407a;margin-top:10px;line-height:1.1}
+  footer{position:absolute;bottom:74px;left:0;right:0;text-align:center}
+  .quote{font-family:'Playfair Display',serif;font-size:36px;line-height:1.35;padding:0 130px}
+  .quote b{color:var(--gold);font-weight:600}
+  .tag{margin-top:14px;font-size:15px;letter-spacing:.3em;color:var(--muted)}
+</style></head>
+<body>
+<div class="frame"></div>
+<header>
+  <div class="kicker">CBN · VIRTUAL ASSET RULES · TRANSITION</div>
+  <h1>Hold still. <em>You're being measured.</em></h1>
+  <div class="sub">Existing operators may continue "only at its existing scale".</div>
+</header>
+
+<div class="stage">
+  <svg class="scene" viewBox="0 0 500 620">
+    <!-- height chart board -->
+    <rect x="40" y="10" width="120" height="510" rx="4" fill="#f5efe3"/>
+    <g font-family="Inter" font-weight="700" font-size="13" fill="#3b4658">
+      <line x1="40" y1="80" x2="80" y2="80" stroke="#0f1b2d" stroke-width="2"/><text x="88" y="85">Licensed</text>
+      <line x1="40" y1="170" x2="70" y2="170" stroke="#0f1b2d" stroke-width="2"/>
+      <line x1="40" y1="260" x2="70" y2="260" stroke="#0f1b2d" stroke-width="2"/>
+      <line x1="40" y1="350" x2="70" y2="350" stroke="#0f1b2d" stroke-width="2"/>
+      <line x1="40" y1="440" x2="70" y2="440" stroke="#0f1b2d" stroke-width="2"/>
+    </g>
+    <!-- the baseline line drawn by the first report -->
+    <line x1="40" y1="240" x2="330" y2="240" stroke="#b3412f" stroke-width="4" stroke-dasharray="10 7"/>
+    <rect x="44" y="200" width="112" height="30" rx="3" fill="#b3412f"/>
+    <text x="100" y="221" text-anchor="middle" font-family="Inter" font-weight="800" font-size="13" fill="#f5efe3">DAY 60 REPORT</text>
+    <!-- crate of dormant wallets -->
+    <rect x="190" y="440" width="130" height="80" fill="#16263d" stroke="#c9a45c" stroke-width="2"/>
+    <text x="255" y="474" text-anchor="middle" font-family="Inter" font-weight="800" font-size="13" fill="#c9a45c">DORMANT</text>
+    <text x="255" y="494" text-anchor="middle" font-family="Inter" font-weight="800" font-size="13" fill="#c9a45c">WALLETS</text>
+    <!-- stick figure on tiptoe with party hat -->
+    <g stroke="#f5efe3" stroke-width="5" stroke-linecap="round" fill="none">
+      <circle cx="255" cy="290" r="22"/>
+      <line x1="255" y1="312" x2="255" y2="380"/>
+      <line x1="255" y1="330" x2="222" y2="300"/>
+      <line x1="255" y1="330" x2="300" y2="350"/>
+      <line x1="255" y1="380" x2="238" y2="436"/>
+      <line x1="255" y1="380" x2="272" y2="436"/>
+      <path d="M246 294 q9 7 18 0"/>
+    </g>
+    <path d="M240 272 L255 232 L270 272 Z" fill="#c9a45c"/>
+    <circle cx="255" cy="230" r="5" fill="#ff7a6b"/>
+    <!-- balloon -->
+    <line x1="300" y1="350" x2="372" y2="190" stroke="#8a96a8" stroke-width="2"/>
+    <ellipse cx="385" cy="140" rx="70" ry="58" fill="#6fcf97"/>
+    <text x="385" y="133" text-anchor="middle" font-family="Inter" font-weight="800" font-size="15" fill="#0f1b2d">ZERO-FEE</text>
+    <text x="385" y="153" text-anchor="middle" font-family="Inter" font-weight="800" font-size="15" fill="#0f1b2d">DECEMBER!</text>
+    <!-- ground -->
+    <line x1="0" y1="520" x2="500" y2="520" stroke="#c9a45c" stroke-width="2" opacity=".5"/>
+    <text x="250" y="580" text-anchor="middle" font-family="Caveat" font-size="30" fill="#c9a45c">"Is this my real height or my festive height?"</text>
+  </svg>
+
+  <div class="card">
+    <div class="ttl">Transition house rules</div>
+    <div class="ttl2">CRYPTO OPERATORS · FROM 5 NOV</div>
+    <ul>
+      <li><b>Register</b><span>Within 30 days</span></li>
+      <li><b>AML controls</b><span>From day one</span></li>
+      <li><b>First report</b><span>Within 60 days: peak, average, active users</span></li>
+      <li><b>Licence application</b><span>Within 180 days</span></li>
+      <li><b>Growing meanwhile</b><span class="no">Only at "existing scale"</span></li>
+      <li><b>"Existing scale" means</b><span>Not defined. <span class="no">See your first report.</span></span></li>
+    </ul>
+    <div class="note">Measure twice. Report once.</div>
+  </div>
+</div>
+
+<footer>
+  <div class="quote">Your first report isn't paperwork.<br><b>It's the baseline you'll be judged against.</b></div>
+  <div class="tag">GOVERNANCE IS THE FIX</div>
+</footer>
+</body></html>

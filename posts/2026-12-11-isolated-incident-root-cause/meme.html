@@ -1,0 +1,94 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Inter:wght@400;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0f1b2d;--gold:#c9a45c;--cream:#f5efe3;--muted:#8a96a8;--red:#ff7a6b;--green:#6fcf97}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1200px;height:1200px;background:var(--navy);font-family:Inter,sans-serif;color:var(--cream);overflow:hidden;position:relative}
+  .frame{position:absolute;inset:36px;border:1.5px solid rgba(201,164,92,.45);border-radius:6px}
+  header{text-align:center;padding-top:72px}
+  .kicker{letter-spacing:.35em;font-size:17px;color:var(--gold);font-weight:600}
+  h1{font-family:'Playfair Display',serif;font-weight:800;font-size:62px;margin-top:14px;line-height:1.05}
+  h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+  .sub{margin-top:12px;font-size:22px;color:var(--muted)}
+  .stage{position:absolute;top:280px;left:80px;right:80px;height:620px}
+  .scene{position:absolute;left:0;top:0;width:500px;height:620px}
+  .card{position:absolute;right:0;top:10px;width:510px;background:var(--cream);color:var(--navy);border-radius:8px;padding:26px 30px 22px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+  .card .ttl{font-family:'Playfair Display',serif;font-weight:800;font-size:30px;line-height:1.15}
+  .card .ttl2{font-size:15px;letter-spacing:.2em;color:#6b7280;font-weight:700;margin-top:6px}
+  .field{margin-top:18px;font-weight:700;font-size:19px}
+  .dd{margin-top:8px;border:2px solid #0f1b2d;border-radius:6px;overflow:hidden}
+  .dd div{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;font-size:19px;line-height:1.3;border-top:1px dashed #c9bfa8}
+  .dd div:first-child{border-top:none}
+  .dd .sel{background:#0f1b2d;color:#f5efe3;font-weight:700}
+  .box{flex:0 0 20px;height:20px;border:2px solid currentColor;border-radius:3px;margin-top:2px;text-align:center;font-size:15px;line-height:16px}
+  .dd .grey{color:#9aa1ab}
+  .dd small{display:block;font-size:15px;font-weight:600;color:#b3412f}
+  .note{font-family:Caveat,cursive;font-size:30px;color:#23407a;margin-top:14px;line-height:1.1}
+  footer{position:absolute;bottom:74px;left:0;right:0;text-align:center}
+  .quote{font-family:'Playfair Display',serif;font-size:36px;line-height:1.35;padding:0 130px}
+  .quote b{color:var(--gold);font-weight:600}
+  .tag{margin-top:14px;font-size:15px;letter-spacing:.3em;color:var(--muted)}
+</style></head>
+<body>
+<div class="frame"></div>
+<header>
+  <div class="kicker">NIS2 · INCIDENT REPORTING · COMMON TEMPLATES</div>
+  <h1>Root cause: <em>please select one.</em></h1>
+  <div class="sub">The final report wants a likely root cause. The deadline wants it now.</div>
+</header>
+
+<div class="stage">
+  <svg class="scene" viewBox="0 0 500 620">
+    <!-- water line -->
+    <rect x="0" y="250" width="500" height="290" rx="6" fill="#16263d"/>
+    <line x1="0" y1="250" x2="500" y2="250" stroke="#8a96a8" stroke-width="2"/>
+    <!-- iceberg tip -->
+    <path d="M200 250 L240 175 L262 195 L290 250 Z" fill="#f5efe3"/>
+    <!-- iceberg below water -->
+    <path d="M200 250 L290 250 L360 330 L420 470 L300 530 L130 520 L70 420 L120 320 Z" fill="#f5efe3" opacity=".22"/>
+    <g font-family="Inter" font-weight="800" font-size="15" fill="#f5efe3" text-anchor="middle">
+      
+      <text x="250" y="350">SAME LOOPHOLE IN:</text>
+      <text x="250" y="380" font-weight="600">refunds</text>
+      <text x="250" y="406" font-weight="600">onboarding</text>
+      <text x="250" y="432" font-weight="600">card disputes</text>
+      <text x="250" y="458" font-weight="600">that vendor's API</text>
+    </g>
+    <text x="100" y="232" text-anchor="middle" font-family="Inter" font-weight="800" font-size="15" fill="#c9a45c">VISIBLE: 10 ACCOUNTS</text>
+    <!-- stick figure on the tip planting a flag -->
+    <g stroke="#f5efe3" stroke-width="5" stroke-linecap="round" fill="none">
+      <circle cx="232" cy="96" r="20"/>
+      <line x1="232" y1="116" x2="232" y2="150"/>
+      <line x1="232" y1="126" x2="262" y2="112"/>
+      <line x1="232" y1="126" x2="208" y2="142"/>
+      <line x1="232" y1="150" x2="222" y2="182"/>
+      <line x1="232" y1="150" x2="246" y2="184"/>
+      <path d="M224 100 q8 6 16 0"/>
+    </g>
+    <!-- flag -->
+    <line x1="266" y1="60" x2="266" y2="200" stroke="#c9a45c" stroke-width="4"/>
+    <rect x="268" y="60" width="128" height="44" fill="#b3412f"/>
+    <text x="332" y="89" text-anchor="middle" font-family="Inter" font-weight="800" font-size="16" fill="#f5efe3">ISOLATED</text>
+    <text x="250" y="590" text-anchor="middle" font-family="Caveat" font-size="30" fill="#c9a45c">"Case closed. Lovely view up here."</text>
+  </svg>
+
+  <div class="card">
+    <div class="ttl">Incident report, day 28</div>
+    <div class="ttl2">FINAL REPORT · LIKELY ROOT CAUSE</div>
+    <div class="field">Root cause (one only):</div>
+    <div class="dd">
+      <div class="sel"><span class="box">✓</span><span>Isolated incident</span></div>
+      <div><span class="box"></span><span>Human error</span></div>
+      <div><span class="box"></span><span>Third-party issue</span></div>
+      <div class="grey"><span class="box"></span><span>We recreated it end to end<small>Unavailable: needs three more weeks</small></span></div>
+    </div>
+    <div class="note">Fits the box. Submitted on time.</div>
+  </div>
+</div>
+
+<footer>
+  <div class="quote">A template standardises the answer.<br><b>Only an investigation earns it.</b></div>
+  <div class="tag">GOVERNANCE IS THE FIX</div>
+</footer>
+</body></html>

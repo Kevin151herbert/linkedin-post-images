@@ -1,0 +1,96 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Inter:wght@400;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0f1b2d;--gold:#c9a45c;--cream:#f5efe3;--muted:#8a96a8;--red:#ff7a6b;--green:#6fcf97}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1200px;height:1200px;background:var(--navy);font-family:Inter,sans-serif;color:var(--cream);overflow:hidden;position:relative}
+  .frame{position:absolute;inset:36px;border:1.5px solid rgba(201,164,92,.45);border-radius:6px}
+  header{text-align:center;padding-top:72px}
+  .kicker{letter-spacing:.35em;font-size:17px;color:var(--gold);font-weight:600}
+  h1{font-family:'Playfair Display',serif;font-weight:800;font-size:58px;margin-top:14px;line-height:1.05}
+  h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+  .sub{margin-top:12px;font-size:22px;color:var(--muted)}
+  .stage{position:absolute;top:290px;left:80px;right:80px;height:600px}
+  .scene{position:absolute;left:0;top:0;width:470px;height:600px}
+  .card{position:absolute;right:0;top:0;width:540px;background:var(--cream);color:var(--navy);border-radius:8px;padding:26px 30px 22px;box-shadow:0 6px 0 rgba(0,0,0,.25)}
+  .card .ttl2{font-size:14px;letter-spacing:.2em;color:#6b7280;font-weight:700}
+  .card .ttl{font-family:'Playfair Display',serif;font-weight:800;font-size:31px;line-height:1.15;margin-top:6px}
+  .rows{margin-top:16px;border:2px solid #0f1b2d;border-radius:6px;overflow:hidden}
+  .rows div{display:flex;justify-content:space-between;gap:14px;padding:11px 14px;font-size:18px;line-height:1.3;border-top:1px dashed #c9bfa8}
+  .rows div:first-child{border-top:none}
+  .rows b{font-weight:700;flex:0 0 44%}
+  .rows span{text-align:right}
+  .rows .bad{color:#b3412f;font-weight:700}
+  .rows .ok{color:#2f7a4d;font-weight:700}
+  .note{font-family:Caveat,cursive;font-size:30px;color:#23407a;margin-top:14px;line-height:1.1}
+  footer{position:absolute;bottom:74px;left:0;right:0;text-align:center}
+  .quote{font-family:'Playfair Display',serif;font-size:36px;line-height:1.35;padding:0 130px}
+  .quote b{color:var(--gold);font-weight:600}
+  .tag{margin-top:14px;font-size:15px;letter-spacing:.3em;color:var(--muted)}
+</style></head>
+<body>
+<div class="frame"></div>
+<header>
+  <div class="kicker">EBA · SUPERVISORY DATA REQUESTS · DRAFT GUIDELINES</div>
+  <h1>Pop quiz <em>cancelled!</em></h1>
+  <div class="sub">Great news for the class. Less great for the homework.</div>
+</header>
+
+<div class="stage">
+  <svg class="scene" viewBox="0 0 470 600">
+    <!-- blackboard -->
+    <rect x="20" y="10" width="420" height="190" rx="6" fill="#1d3b2f" stroke="#a8844a" stroke-width="10"/>
+    <text x="230" y="70" text-anchor="middle" font-family="Caveat" font-size="40" fill="#f5efe3">Friday 5pm quiz:</text>
+    <text x="230" y="115" text-anchor="middle" font-family="Caveat" font-size="34" fill="#f5efe3">"Sector exposure, by Monday"</text>
+    <line x1="60" y1="150" x2="400" y2="95" stroke="#ff7a6b" stroke-width="7" stroke-linecap="round"/>
+    <text x="230" y="180" text-anchor="middle" font-family="Caveat" font-size="30" fill="#6fcf97">Must now be pre-checked &amp; logged</text>
+    <!-- desk -->
+    <rect x="150" y="430" width="240" height="18" rx="3" fill="#a8844a"/>
+    <line x1="170" y1="448" x2="170" y2="540" stroke="#a8844a" stroke-width="8"/>
+    <line x1="370" y1="448" x2="370" y2="540" stroke="#a8844a" stroke-width="8"/>
+    <!-- spreadsheet pile -->
+    <rect x="282" y="372" width="104" height="58" fill="#f5efe3" transform="rotate(-6 333 401)"/>
+    <rect x="288" y="360" width="104" height="58" fill="#e8dfcc" transform="rotate(4 339 389)"/>
+    <text x="339" y="388" text-anchor="middle" font-family="Inter" font-weight="800" font-size="11" fill="#0f1b2d" transform="rotate(4 339 389)">v7_FINAL</text>
+    <text x="339" y="403" text-anchor="middle" font-family="Inter" font-weight="800" font-size="10" fill="#b3412f" transform="rotate(4 339 389)">_final(2).xlsx</text>
+    <!-- student, feet up, arms up -->
+    <g stroke="#f5efe3" stroke-width="5" stroke-linecap="round" fill="none">
+      <circle cx="110" cy="300" r="22"/>
+      <path d="M101 305 q9 7 18 0"/>
+      <line x1="110" y1="322" x2="110" y2="400"/>
+      <line x1="110" y1="340" x2="70" y2="275"/>
+      <line x1="110" y1="340" x2="150" y2="275"/>
+      <line x1="110" y1="400" x2="160" y2="405"/>
+      <line x1="160" y1="405" x2="190" y2="425"/>
+      <line x1="110" y1="400" x2="150" y2="420"/>
+      <line x1="150" y1="420" x2="175" y2="428"/>
+    </g>
+    <!-- chair -->
+    <path d="M80 410 L140 410 L140 420 L80 420 Z" fill="#8a96a8"/>
+    <line x1="90" y1="420" x2="80" y2="540" stroke="#8a96a8" stroke-width="6"/>
+    <line x1="130" y1="420" x2="140" y2="540" stroke="#8a96a8" stroke-width="6"/>
+    <line x1="0" y1="540" x2="470" y2="540" stroke="#8a96a8" stroke-width="2"/>
+    <text x="235" y="585" text-anchor="middle" font-family="Caveat" font-size="32" fill="#c9a45c">"Our data must be fine now."</text>
+  </svg>
+
+  <div class="card">
+    <div class="ttl2">REPORT CARD · BANK DATA · 2027</div>
+    <div class="ttl">Term report</div>
+    <div class="rows">
+      <div><b>Template returns</b><span class="ok">A+ (rehearsed)</span></div>
+      <div><b>Surprise questions</b><span>None set this term</span></div>
+      <div><b>Data lineage</b><span class="bad">Not tested</span></div>
+      <div><b>Source of truth</b><span class="bad">Three, disagreeing</span></div>
+      <div><b>Key person</b><span class="bad">On leave</span></div>
+      <div><b>Weekend heroics</b><span>Discontinued</span></div>
+    </div>
+    <div class="note">Teacher's comment: quiet term. Possibly too quiet.</div>
+  </div>
+</div>
+
+<footer>
+  <div class="quote">Fewer questions don't make your data better.<br><b>They make its flaws quieter.</b></div>
+  <div class="tag">GOVERNANCE IS THE FIX</div>
+</footer>
+</body></html>

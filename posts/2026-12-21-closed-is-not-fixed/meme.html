@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Inter:wght@400;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1200px;height:1200px;background:#0f1b2d;font-family:Inter,sans-serif;color:#f5efe3;overflow:hidden;position:relative}
+.frame{position:absolute;inset:36px;border:1.5px solid rgba(201,164,92,.45);border-radius:6px}
+header{text-align:center;padding-top:76px}
+.kicker{letter-spacing:.32em;font-size:18px;color:#c9a45c;font-weight:600}
+h1{font-family:'Playfair Display',serif;font-weight:800;font-size:62px;margin-top:14px;line-height:1.1}
+h1 em{font-weight:500;color:#c9a45c}
+.scene{position:absolute;left:80px;top:262px;width:1040px;height:680px;border-radius:8px;background:#f5efe3;overflow:hidden}
+.card{position:absolute;left:520px;top:40px;width:490px;height:600px;background:#fff;border:3px solid #0f1b2d;border-radius:10px;color:#0f1b2d;padding:26px 26px}
+.card h2{font-size:24px;font-weight:800;letter-spacing:.08em;border-bottom:3px solid #0f1b2d;padding-bottom:12px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:23px;table-layout:fixed}
+th{font-size:16px;letter-spacing:.1em;color:#6b6b6b;text-align:left;padding:10px 4px 6px}
+td{padding:15px 4px;border-bottom:1.5px solid #dccfb2;font-weight:600;vertical-align:top;line-height:1.25}
+.ok{color:#2f7a4d;font-weight:800;white-space:nowrap}
+.no{color:#b3412f;font-weight:800;white-space:nowrap}
+.pack{margin-top:16px;background:#2f7a4d;color:#fff;font-weight:800;font-size:23px;text-align:center;border-radius:8px;padding:14px}
+.note{font-family:Caveat,cursive;font-size:34px;color:#b3412f;margin-top:8px;text-align:center}
+footer{position:absolute;bottom:78px;left:0;right:0;text-align:center;font-family:'Playfair Display',serif;font-size:40px;line-height:1.35}
+footer b{color:#c9a45c;font-weight:600}
+</style></head><body><div class="frame"></div>
+<header><div class="kicker">REMEDIATION TRACKER · 2027</div><h1>Closed on time. <em>Still dripping.</em></h1></header>
+<div class="scene"><div style="position:absolute;left:0;right:0;bottom:0;height:70px;background:#dccfb2"></div>
+<svg viewBox="0 0 500 680" width="500" height="680" style="position:absolute;left:0;top:0" font-family="Inter">
+<!-- pipe -->
+<rect x="0" y="120" width="420" height="56" fill="#9aa3ad" stroke="#0f1b2d" stroke-width="4"/>
+<rect x="392" y="120" width="56" height="200" fill="#9aa3ad" stroke="#0f1b2d" stroke-width="4"/>
+<rect x="383" y="104" width="74" height="30" rx="4" fill="#7d8790" stroke="#0f1b2d" stroke-width="4"/>
+<!-- sign taped over the leak -->
+<g transform="rotate(-4 190 150)">
+<rect x="100" y="92" width="190" height="118" rx="6" fill="#fff" stroke="#0f1b2d" stroke-width="4"/>
+<text x="195" y="128" text-anchor="middle" font-size="17" font-weight="700" fill="#0f1b2d">FINDING 2024-17</text>
+<text x="195" y="172" text-anchor="middle" font-size="34" font-weight="800" fill="#2f7a4d">CLOSED ✓</text>
+<text x="195" y="198" text-anchor="middle" font-size="15" font-weight="600" fill="#6b6b6b">signed: finding owner</text>
+<rect x="88" y="86" width="40" height="16" fill="#e8d9a8" opacity=".9" transform="rotate(-30 108 94)"/>
+<rect x="262" y="196" width="40" height="16" fill="#e8d9a8" opacity=".9" transform="rotate(-30 282 204)"/>
+</g>
+<!-- drips -->
+<path d="M200 222 q-9 16 0 22 q9 -6 0 -22z" fill="#3b78c2"/>
+<path d="M203 268 q-9 16 0 22 q9 -6 0 -22z" fill="#3b78c2"/>
+<path d="M199 316 q-9 16 0 22 q9 -6 0 -22z" fill="#3b78c2"/>
+<!-- bucket -->
+<path d="M120 470 L280 470 L264 590 L136 590 Z" fill="#b3412f" stroke="#0f1b2d" stroke-width="4"/>
+<ellipse cx="200" cy="470" rx="80" ry="13" fill="#3b78c2" stroke="#0f1b2d" stroke-width="4"/>
+<text x="200" y="527" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">COMPENSATING</text>
+<text x="200" y="550" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">CONTROL</text>
+<!-- puddle -->
+<ellipse cx="200" cy="612" rx="120" ry="14" fill="#3b78c2" opacity=".55"/>
+<!-- stick figure, thumbs up -->
+<circle cx="385" cy="400" r="34" fill="#fff" stroke="#0f1b2d" stroke-width="4"/>
+<circle cx="374" cy="395" r="4" fill="#0f1b2d"/><circle cx="396" cy="395" r="4" fill="#0f1b2d"/>
+<path d="M370 412 q15 14 30 0" stroke="#0f1b2d" stroke-width="4" fill="none"/>
+<path d="M385 434 V530 M385 530 L355 605 M385 530 L415 605 M385 470 L345 500 M385 470 L430 438" stroke="#0f1b2d" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="434" cy="430" r="10" fill="#fff" stroke="#0f1b2d" stroke-width="4"/>
+<path d="M434 420 V404" stroke="#0f1b2d" stroke-width="5" stroke-linecap="round"/>
+<!-- speech bubble -->
+<rect x="250" y="250" width="232" height="70" rx="16" fill="#fff" stroke="#0f1b2d" stroke-width="3"/>
+<path d="M380 320 L392 352 L402 320" fill="#fff" stroke="#0f1b2d" stroke-width="3"/><path d="M382 318 H400" stroke="#fff" stroke-width="5"/>
+<text x="366" y="293" text-anchor="middle" font-size="22" font-weight="700" fill="#0f1b2d">Deadline met!</text>
+</svg>
+<div class="card"><h2>OPEN FINDINGS: 0</h2>
+<table><tr><th style="width:40%">FINDING</th><th style="width:32%">STATUS</th><th style="width:28%">RE-TEST</th></tr>
+<tr><td>Access reviews</td><td class="ok">Closed ✓</td><td class="no">No</td></tr>
+<tr><td>Vendor exit plan</td><td class="ok">Closed ✓</td><td class="no">No</td></tr>
+<tr><td>Data lineage</td><td class="ok">Accepted ✓</td><td class="no">Who?</td></tr>
+<tr><td>Patch backlog</td><td class="ok">Closed ✓</td><td class="no">Next year</td></tr>
+</table>
+<div class="pack">Board pack: 95% closed on time!</div>
+<div class="note">Supervisor's note: we'll check.</div>
+</div>
+</div>
+<footer>A finding isn't fixed when it's closed.<br><b>It's fixed when the test passes again.</b></footer>
+</body></html>

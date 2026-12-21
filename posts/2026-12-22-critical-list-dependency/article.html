@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Supervised Is Not the Same as Safe for You</title></head><body>
+<h1>Supervised Is Not the Same as Safe for You</h1>
+<h2>Europe's list of critical tech providers tells you where the continent depends. It says nothing about where your firm does, and it may quietly teach your board to stop asking.</h2>
+<p><i>Publishing note: use the meme image as the header image: <a href="https://raw.githubusercontent.com/Kevin151herbert/linkedin-post-images/main/posts/2026-12-22-critical-list-dependency/meme.png">meme.png</a></i></p>
+<hr>
+<p>On 16 December 2026, the three European Supervisory Authorities, the EBA, EIOPA and ESMA, published their second annual list of critical ICT third-party providers under the Digital Operational Resilience Act. Nineteen firms are on it: the large cloud platforms, data centre operators, telecoms groups, consultancies and financial data houses that much of European finance runs on. They will be overseen directly, with the EBA as Lead Overseer, and the regulators say they will keep engaging with them throughout 2027.</p>
+<p>This is a genuinely good development. For years, supervisors could examine a bank's outsourcing contract but not the company on the other side of it. Now they can look at the provider itself.</p>
+<p>So it feels natural to draw a comforting conclusion: if our cloud provider is on the list, someone serious is watching it, and we can spend our attention elsewhere. That conclusion is where the trouble starts.</p>
+<h2>What the list actually measures</h2>
+<p>The designation is built from data that financial entities report themselves, through their registers of information: the inventories of ICT contracts that DORA requires every firm to keep. The regulators add up those registers across the European Union and ask which providers the system as a whole could not easily do without.</p>
+<p>That is the right question for a regulator. It is the wrong question for your firm. The list measures Europe's concentration, not yours. A provider can be critical to the continent and peripheral to you. More dangerously, a provider can be critical to you and invisible to the continent.</p>
+<p>Picture a mid-size payments firm. Its core banking runs on a listed cloud platform, and the board has heard that this platform is now under EU oversight. But its customer onboarding depends on a single identity-verification API from a small specialist, and its transaction alerts go through one messaging gateway. Neither will ever appear on a list of nineteen. Either one, failing on a Tuesday morning, would stop new customers or blind the fraud team. The list does not lie about any of this. It simply was never designed to answer it.</p>
+<h2>The missed angle: oversight can lower your guard</h2>
+<p>Most coverage of the designation makes three points: the providers are now supervised, firms keep full responsibility, and contracts should be reviewed. All true. The law is clear that financial entities using ICT services remain fully responsible for meeting their own obligations under DORA. What gets less attention is how people inside a firm will actually behave once a provider carries a regulator's name.</p>
+<p>My reading, offered as analysis rather than anything the regulators have said, is this: the designation creates a halo. A busy vendor management team, asked to cover hundreds of contracts with a small budget, will naturally spend less time on the providers that "the EBA already oversees". Due diligence questionnaires get shorter. Exit plans for the biggest providers stay theoretical, because surely the regulator would not let them fail. Attention drifts to wherever the list points, which is exactly where it is least needed.</p>
+<p>There is a second gap. Oversight looks at the provider's own risk management and governance. It does not look at how you configured the service you bought. A cloud platform can be resilient while your deployment on it sits in one region, shares one set of administrator credentials and has never been restored from backup. Shared responsibility does not disappear because one half of it is now supervised.</p>
+<p>And there is a third, quieter one. Because the list is built from firms' registers, its quality depends on theirs. A register filled in to meet a submission deadline, with critical functions mapped loosely and subcontractors left out, produces a picture of dependence that is tidy and wrong, at the firm level first and then at the European level.</p>
+<h2>Why this matters beyond Europe</h2>
+<p>When I worked in GRC at a fast-growing Nigerian neobank, I worked directly with the founders. While they were in discussions with investors, they could call at any moment and expect a current view of the controls across our systems, applications and business processes. That taught me something no framework did: in the rooms where real decisions are made, you need to know how your own controls serve the business. Someone else's assurance is no substitute.</p>
+<p>The same holds for any firm, in Lagos or in Frankfurt, that relies on these providers. Nigerian institutions that use the same global clouds and software houses have no European overseer watching those providers on their behalf. But even in the EU, the overseer's attention is not yours to borrow. "The vendor is regulated" describes the vendor's situation. It does not describe your resilience.</p>
+<h2>What this means for you</h2>
+<p>🟢 <b>Map functions, not suppliers.</b> For each critical or important function, trace every provider it touches, including the small ones and the subcontractors behind them. Your real concentration risk lives in that map, not in a list of nineteen.</p>
+<p>🟢 <b>Test your own configuration.</b> Restore a critical service on a listed platform, in a different region, using credentials an attacker would not have. The provider's resilience is its job. Your setup is yours.</p>
+<p>🔴 <b>Lighter due diligence for listed providers.</b> Oversight findings can inform your view, but they do not replace your assessment. If anything, a listed provider deserves a sharper exit plan, because everyone else depends on it too.</p>
+<p>🔴 <b>A register of information treated as a form.</b> It is the raw material for your own concentration analysis and for Europe's. Errors in it travel upwards.</p>
+<p>❌ <b>Stop treating the regulators' list as your concentration risk assessment.</b> It answers a different question, for a different audience.</p>
+<p>Four questions for your next vendor review:</p>
+<ul>
+<li><p><b>Which of our critical functions would stop</b> if a provider that is not on the list failed tomorrow?</p></li>
+<li><p><b>For the listed providers we use, what have we tested ourselves</b> in the last 12 months, rather than accepted from them?</p></li>
+<li><p><b>Did our due diligence on any provider get lighter</b> after it was designated, and was that a decision or a drift?</p></li>
+<li><p><b>Who checked that our register of information</b> matches how our services really run?</p></li>
+</ul>
+<blockquote><p><i>If our most important provider went down this morning, would we be relying on our own evidence, or on the fact that a regulator in Paris is watching it?</i></p></blockquote>
+<p>The designation is a real step forward for the system. It will make the biggest providers more transparent and more accountable. It will not make your dependency on them any smaller, and it will not find the small vendor that holds up your onboarding. That part stays on your desk.</p>
+<p><b>The regulators oversee the provider. Only you oversee the dependency.</b></p>
+<h2>Sources</h2>
+<ul>
+<li><p><a href="https://eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation">EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process (16 December 2026)</a></p></li>
+<li><p><a href="https://www.eba.europa.eu/publications-and-media/press-releases/european-supervisory-authorities-designate-critical-ict-third-party-providers-under-digital">European Supervisory Authorities designate critical ICT third-party providers under DORA (18 November 2025)</a></p></li>
+<li><p><a href="https://eur-lex.europa.eu/eli/reg/2022/2554/oj">Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA), in particular Article 28</a></p></li>
+</ul>
+<hr>
+<p><i>If this resonated, subscribe for new pieces on governance, risk and technology twice a week, written for people who have to make the rules work on Monday morning.</i></p>
+</body></html>
